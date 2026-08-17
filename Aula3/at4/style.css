@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(160, 211, 150);
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 24px;
+}
+
+.foto {
+    height: 130px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(141, 168, 76);
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Cambria;
+}
+
+.foto-1 {
+    background-color: beige;
+}
+
+.foto-2 {
+    background-color: beige;
+}
+
+.foto-3 {
+    background-color: beige;
+}
+
+.foto-4 {
+    background-color: beige;
+}
+
+.foto-5 {
+    background-color: beige;
+}
+
+.foto-6 {
+    background-color: beige;
+}

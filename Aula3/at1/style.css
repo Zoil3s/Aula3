@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+}
+
+nav {
+    background-color: rgb(95, 95, 95);
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.site {
+    color: aliceblue;
+    font-size: 20px;
+    font-width: bold;
+}
+
+.links {
+    display: flex;
+    gap: 24px;
+}
+
+.links a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
