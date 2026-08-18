@@ -1,0 +1,53 @@
+body {
+    background-color: beige;
+}
+
+.pagina {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto;
+    min-height: 98vh;
+    gap: 8px;
+}
+
+header, footer {
+    grid-column: 1 / -1;
+}
+
+header {
+    background-color: rgb(228, 187, 137);
+    color: rgb(99, 85, 85);
+    padding: 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+aside {
+    background-color: rgb(230, 193, 148);
+    padding: 20px;
+}
+
+main {
+    background-color: rgb(226, 196, 159);
+    padding: 24px;
+    color: rgb(99, 85, 85);
+}
+
+footer {
+    background-color: rgb(228, 187, 137);
+    color: rgb(99, 85, 85);
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.links a {
+    color: rgb(99, 85, 85);
+    font-size: 16;
+}
+
+.links p {
+    color: rgb(99, 85, 85);
+    font-size: 24px;
+    margin-left: 12px;
+}
